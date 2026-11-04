@@ -23,9 +23,9 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/bulletproof_v8_b6.jpg',
     },
     rates: {
-      tenHoursCity: 'Contact for B6+ Quote',
+      tenHoursCity: 'Rs. 90,000 / 12 Hrs',
       intercityPerKm: 'Custom Ballistic Escort Rate',
-      dailyOrEvent: 'VIP Security Protocol on Request',
+      dailyOrEvent: 'Rs. 90,000 / 12 Hrs',
     },
     specs: {
       engine: '4.6L / 5.7L V8 32-Valve Powerhouse Built for Armored Payload',
@@ -63,9 +63,9 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/bulletproof_prado_b6.jpg',
     },
     rates: {
-      tenHoursCity: 'Contact for B6+ Quote',
+      tenHoursCity: 'Rs. 50,000 / 10 Hrs',
       intercityPerKm: 'Custom Ballistic Escort Rate',
-      dailyOrEvent: 'Diplomatic Protocol on Request',
+      dailyOrEvent: 'Rs. 50,000 / 10 Hrs',
     },
     specs: {
       engine: '2.8L D-4D Turbocharged Diesel Armored Tune',
@@ -103,9 +103,9 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/bulletproof_fortuner_b6.jpg',
     },
     rates: {
-      tenHoursCity: 'Contact for B6+ Quote',
+      tenHoursCity: 'Rs. 50,000 / 10 Hrs',
       intercityPerKm: 'Custom Ballistic Escort Rate',
-      dailyOrEvent: 'VIP Security Escort on Request',
+      dailyOrEvent: 'Rs. 50,000 / 10 Hrs',
     },
     specs: {
       engine: '2.8L 1GD-FTV Heavy Duty Intercooled Diesel (Sigma 4)',
@@ -143,9 +143,9 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/bulletproof_revo_b6.jpg',
     },
     rates: {
-      tenHoursCity: 'Contact for B6+ Quote',
+      tenHoursCity: 'Rs. 50,000 / 10 Hrs',
       intercityPerKm: 'Custom Ballistic Escort Rate',
-      dailyOrEvent: 'VIP Protocol Escort on Request',
+      dailyOrEvent: 'Rs. 50,000 / 10 Hrs',
     },
     specs: {
       engine: '2.8L High-Torque Turbo Diesel Armored Chassis (500 Nm Torque)',
@@ -291,9 +291,9 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/fortuner_legender.jpg',
     },
     rates: {
-      tenHoursCity: 'Rs. 18,000 / 10 Hrs',
+      tenHoursCity: 'Rs. 16,000 / 10 Hrs',
       intercityPerKm: 'Rs. 75 / km',
-      dailyOrEvent: 'Rs. 20,000 / Protocol',
+      dailyOrEvent: 'Rs. 18,000 / Protocol',
     },
     specs: {
       engine: '2.8L 1GD-FTV High-Torque Turbo Diesel',
@@ -477,9 +477,9 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/audi_wedding.jpg',
     },
     rates: {
-      tenHoursCity: 'Depending on Ride',
+      tenHoursCity: 'Rs. 25,000 / 10 Hrs',
       intercityPerKm: 'Rs. 120 / km',
-      dailyOrEvent: 'Depending on Ride',
+      dailyOrEvent: 'Rs. 25,000 / Event',
     },
     specs: {
       engine: '2.0L TFSI Turbocharged German Engine',
@@ -662,9 +662,9 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/honda_brv.jpg',
     },
     rates: {
-      tenHoursCity: 'Rs. 8,000 / 10 Hrs',
+      tenHoursCity: 'Rs. 7,000 / 10 Hrs',
       intercityPerKm: 'Rs. 45 / km',
-      dailyOrEvent: 'Rs. 9,500 / Day',
+      dailyOrEvent: 'Rs. 8,500 / Day',
     },
     specs: {
       engine: '1.5L i-VTEC SOHC 4-Cylinder 16-Valve (118 hp)',

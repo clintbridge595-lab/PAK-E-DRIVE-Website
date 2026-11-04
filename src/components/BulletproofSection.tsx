@@ -85,12 +85,12 @@ export const BulletproofSection: React.FC<BulletproofSectionProps> = ({
                 id={`bulletproof-card-${vehicle.id}`}
                 className="bg-white rounded-xl border border-[#E5E5E5] shadow-xs hover:shadow-md transition-all duration-300 flex flex-col overflow-hidden group hover:-translate-y-1"
               >
-                {/* Image Box */}
-                <div className="relative h-48 w-full bg-neutral-100 overflow-hidden">
+                {/* Image Box - Seamless Pure White Background */}
+                <div className="relative h-48 w-full bg-white overflow-hidden flex items-center justify-center border-b border-[#E5E5E5]">
                   <img
                     src={vehicle.image}
                     alt={vehicle.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500"
                     referrerPolicy="no-referrer"
                   />
                   <span className="absolute top-2.5 left-2.5 bg-[#0D919C] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-[4px] shadow-xs">
@@ -119,6 +119,11 @@ export const BulletproofSection: React.FC<BulletproofSectionProps> = ({
                         <span className="text-[10px] uppercase font-bold text-neutral-500 mb-0.5">Gear</span>
                         <span className="text-xs font-bold text-[#111111]">{vehicle.gear}</span>
                       </div>
+                    </div>
+                    {/* Rate Display */}
+                    <div className="flex items-center justify-between pb-2 mb-1">
+                      <span className="text-[11px] font-semibold text-neutral-500">Security Duty</span>
+                      <span className="text-xs sm:text-sm font-black text-[#111111]">{vehicle.rates?.tenHoursCity}</span>
                     </div>
                   </div>
 

@@ -103,19 +103,19 @@ export const Fleet3DShowroom: React.FC<Fleet3DShowroomProps> = ({ onOpenSpecs })
             </div>
           </div>
 
-          {/* Main Visual Display Frame */}
-          <div className="relative w-full h-72 sm:h-96 lg:h-[420px] rounded-xl overflow-hidden bg-neutral-900 flex items-center justify-center">
+          {/* Main Visual Display Frame - Seamless Pure White Background */}
+          <div className="relative w-full h-72 sm:h-96 lg:h-[420px] rounded-xl overflow-hidden bg-white border border-[#E5E5E5] flex items-center justify-center">
             <img
               src={getDisplayImage()}
               alt={currentVehicle.name}
-              className="w-full h-full object-cover transition-opacity duration-300"
+              className="w-full h-full object-contain p-4 transition-opacity duration-300"
               referrerPolicy="no-referrer"
             />
 
             {/* Left & Right Car Cycler Buttons */}
             <button
               onClick={handlePrev}
-              className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/60 hover:bg-black text-white flex items-center justify-center transition-all cursor-pointer border border-white/20 shadow-md"
+              className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-neutral-900/80 hover:bg-neutral-950 text-white flex items-center justify-center transition-all cursor-pointer border border-neutral-700 shadow-md"
               aria-label="Previous Vehicle"
             >
               <ChevronLeft className="w-5 h-5" />
@@ -123,7 +123,7 @@ export const Fleet3DShowroom: React.FC<Fleet3DShowroomProps> = ({ onOpenSpecs })
 
             <button
               onClick={handleNext}
-              className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/60 hover:bg-black text-white flex items-center justify-center transition-all cursor-pointer border border-white/20 shadow-md"
+              className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-neutral-900/80 hover:bg-neutral-950 text-white flex items-center justify-center transition-all cursor-pointer border border-neutral-700 shadow-md"
               aria-label="Next Vehicle"
             >
               <ChevronRight className="w-5 h-5" />

@@ -155,10 +155,11 @@ export const HeroCarousel: React.FC<HeroCarouselProps> = ({
                 onClick={handleCarClick}
                 className="relative z-10 w-[290px] h-[290px] sm:w-[390px] sm:h-[390px] cursor-pointer group flex items-center justify-center animate-float-3d"
               >
-                {/* Organic Red Circle Boundary Ring */}
+                {/* Circle Boundary Ring */}
                 <div 
-                  className="relative w-full h-full rounded-full p-2.5 sm:p-3 bg-gradient-to-tr from-[#991B1B] via-[#C8102E] to-[#DC2626] shadow-2xl flex items-center justify-center border-4 border-white/40"
+                  className="relative w-full h-full rounded-full p-2.5 sm:p-3 shadow-2xl flex items-center justify-center border-4 border-white/40"
                   style={{
+                    backgroundColor: '#e8dcdc',
                     clipPath: 'circle(50% at 50% 50%)',
                     WebkitClipPath: 'circle(50% at 50% 50%)',
                   }}

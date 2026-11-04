@@ -324,12 +324,12 @@ export const FleetGrid: React.FC<FleetGridProps> = ({
               id={`vehicle-card-${vehicle.id}`}
               className="bg-white rounded-xl border border-[#E5E5E5] shadow-xs hover:shadow-md transition-all duration-300 flex flex-col overflow-hidden group font-sans"
             >
-              {/* Car image on top */}
-              <div className="relative h-52 sm:h-56 w-full bg-neutral-100 overflow-hidden">
+              {/* Car image on top - Seamless Pure White Background */}
+              <div className="relative h-52 sm:h-56 w-full bg-white overflow-hidden flex items-center justify-center">
                 <img
                   src={vehicle.image}
                   alt={vehicle.name}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500"
                   referrerPolicy="no-referrer"
                 />
               </div>
