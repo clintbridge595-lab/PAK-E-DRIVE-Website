@@ -1,6 +1,6 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState } from 'react';
 import { openWhatsApp } from '../utils/whatsapp';
-import { ChevronLeft, ChevronRight, Maximize2, X, Star } from 'lucide-react';
+import { Maximize2, X } from 'lucide-react';
 
 interface ChanganOshanShowcaseProps {
   onOpenBooking?: (vehicleName?: string) => void;
@@ -14,80 +14,17 @@ interface PhotoItem {
   src: string;
 }
 
-const OSHAN_PHOTOS: PhotoItem[] = [
-  {
-    id: 'front-angle',
-    title: 'Executive Front 3/4 Stance',
-    angle: 'Dynamic 3/4 View',
-    description: 'Gloss Black finish with aerodynamic body lines and sculpted side panels.',
-    src: '/cars/oshan_x7_angle.jpg',
-  },
-  {
-    id: 'front-grille',
-    title: 'Cascade Chrome Grille & Matrix LEDs',
-    angle: 'Frontal Fascia',
-    description: 'Intricate cascading diamond mesh chrome grille with piercing LED headlights.',
-    src: '/cars/oshan_x7_front.jpg',
-  },
-  {
-    id: 'side-profile',
-    title: 'Aerodynamic Side Profile',
-    angle: 'Side View',
-    description: '19-inch two-tone diamond-cut turbine alloy wheels and floating roofline styling.',
-    src: '/cars/oshan_x7_side.jpg',
-  },
-  {
-    id: 'rear-lightbar',
-    title: 'Continuous LED Tail Lightbar',
-    angle: 'Rear Profile',
-    description: 'Full-width signature LED lightbar, dual chrome exhaust outlets, and sport spoiler.',
-    src: '/cars/oshan_x7_rear.jpg',
-  },
-  {
-    id: 'main-stance',
-    title: 'Changan Oshan X7 FutureSense Edition',
-    angle: 'Luxury Stance',
-    description: 'Prestigious 7-seater luxury SUV designed for VIP executive family travel and weddings.',
-    src: '/cars/oshan_x7.jpg',
-  },
-];
+const OSHAN_PHOTO: PhotoItem = {
+  id: 'main-stance',
+  title: 'Changan Oshan X7 FutureSense Edition',
+  angle: 'Luxury Stance',
+  description: 'Prestigious 7-seater luxury SUV designed for VIP executive family travel and weddings.',
+  src: '/cars/oshan_x7.jpg',
+};
 
 export const ChanganOshanShowcase: React.FC<ChanganOshanShowcaseProps> = ({ onOpenBooking }) => {
-  const [activeIndex, setActiveIndex] = useState<number>(0);
   const [lightboxOpen, setLightboxOpen] = useState<boolean>(false);
-  const [isAutoPlaying, setIsAutoPlaying] = useState<boolean>(false);
-  const scrollContainerRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    if (!isAutoPlaying) return;
-    const interval = setInterval(() => {
-      setActiveIndex((prev) => (prev + 1) % OSHAN_PHOTOS.length);
-    }, 6000);
-    return () => clearInterval(interval);
-  }, [isAutoPlaying]);
-
-  useEffect(() => {
-    if (scrollContainerRef.current) {
-      const container = scrollContainerRef.current;
-      const activeEl = container.children[activeIndex] as HTMLElement;
-      if (activeEl) {
-        const targetScroll = activeEl.offsetLeft - (container.clientWidth / 2) + (activeEl.offsetWidth / 2);
-        container.scrollTo({ left: Math.max(0, targetScroll), behavior: 'smooth' });
-      }
-    }
-  }, [activeIndex]);
-
-  const handlePrev = () => {
-    setIsAutoPlaying(false);
-    setActiveIndex((prev) => (prev - 1 + OSHAN_PHOTOS.length) % OSHAN_PHOTOS.length);
-  };
-
-  const handleNext = () => {
-    setIsAutoPlaying(false);
-    setActiveIndex((prev) => (prev + 1) % OSHAN_PHOTOS.length);
-  };
-
-  const currentPhoto = OSHAN_PHOTOS[activeIndex];
+  const currentPhoto = OSHAN_PHOTO;
 
   const handleWhatsAppBooking = () => {
     openWhatsApp(
@@ -129,49 +66,34 @@ export const ChanganOshanShowcase: React.FC<ChanganOshanShowcaseProps> = ({ onOp
         {/* Showcase Grid: Featured Big Viewer & Details Panel in White Card */}
         <div className="bg-white rounded-2xl border border-[#E5E5E5] overflow-hidden shadow-xs grid grid-cols-1 lg:grid-cols-12 mb-8">
           {/* Main Visual Frame (8 cols on lg) */}
-          <div className="lg:col-span-8 relative bg-neutral-950 flex items-center justify-center min-h-[320px] sm:min-h-[440px] overflow-hidden group">
-            <img
-              src={currentPhoto.src}
-              alt={currentPhoto.title}
-              className="w-full h-full object-cover max-h-[500px] transition-all duration-500"
-              referrerPolicy="no-referrer"
-            />
+          <div className="lg:col-span-8 relative bg-white flex flex-col justify-between min-h-[340px] sm:min-h-[440px] overflow-hidden group">
+            <div className="relative flex-1 flex items-center justify-center p-4 bg-white">
+              <img
+                src={currentPhoto.src}
+                alt={currentPhoto.title}
+                className="w-full h-full max-h-[420px] object-contain object-center"
+                referrerPolicy="no-referrer"
+              />
 
-            {/* Gradient Overlays */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/20 pointer-events-none" />
+              {/* Lightbox / Expand Button */}
+              <button
+                onClick={() => setLightboxOpen(true)}
+                className="absolute top-4 right-4 bg-neutral-900/75 hover:bg-black text-white p-2 rounded-lg border border-white/20 transition-colors cursor-pointer"
+                title="View Full Size"
+              >
+                <Maximize2 className="w-4 h-4" />
+              </button>
+            </div>
 
-            {/* Lightbox / Expand Button */}
-            <button
-              onClick={() => setLightboxOpen(true)}
-              className="absolute top-4 right-4 bg-black/60 hover:bg-black text-white p-2 rounded-lg border border-white/20 transition-colors cursor-pointer"
-              title="View Full Size"
-            >
-              <Maximize2 className="w-4 h-4" />
-            </button>
-
-            {/* Left & Right Slide Navigation Arrows */}
-            <button
-              onClick={handlePrev}
-              className="absolute left-3 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black text-white p-2.5 rounded-full border border-white/20 transition-all cursor-pointer opacity-90 hover:scale-105"
-              aria-label="Previous photo"
-            >
-              <ChevronLeft className="w-5 h-5" />
-            </button>
-            <button
-              onClick={handleNext}
-              className="absolute right-3 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black text-white p-2.5 rounded-full border border-white/20 transition-all cursor-pointer opacity-90 hover:scale-105"
-              aria-label="Next photo"
-            >
-              <ChevronRight className="w-5 h-5" />
-            </button>
-
-            {/* Bottom Caption Overlay */}
-            <div className="absolute bottom-4 left-4 right-4 text-white">
-              <span className="text-xs uppercase font-bold text-[#0D919C] bg-white px-2 py-0.5 rounded-[4px] inline-block mb-1">
-                {currentPhoto.angle}
-              </span>
-              <h3 className="text-lg sm:text-xl font-bold">{currentPhoto.title}</h3>
-              <p className="text-xs text-neutral-200 mt-0.5 line-clamp-1">{currentPhoto.description}</p>
+            {/* Clean Bottom Caption Bar */}
+            <div className="px-5 py-3.5 bg-neutral-50 border-t border-[#E5E5E5] flex items-center justify-between gap-4">
+              <div>
+                <span className="text-[11px] uppercase font-bold text-[#0D919C] inline-block mr-2">
+                  {currentPhoto.angle}
+                </span>
+                <h3 className="text-base sm:text-lg font-bold text-[#111111] inline">{currentPhoto.title}</h3>
+                <p className="text-xs text-neutral-600 mt-0.5 line-clamp-1">{currentPhoto.description}</p>
+              </div>
             </div>
           </div>
 
@@ -235,41 +157,6 @@ export const ChanganOshanShowcase: React.FC<ChanganOshanShowcaseProps> = ({ onOp
               </button>
             </div>
           </div>
-        </div>
-
-        {/* Thumbnail Carousel Row */}
-        <div 
-          ref={scrollContainerRef}
-          className="flex items-center gap-3 overflow-x-auto pb-2 no-scrollbar"
-        >
-          {OSHAN_PHOTOS.map((photo, index) => {
-            const isActive = index === activeIndex;
-            return (
-              <button
-                key={photo.id}
-                onClick={() => {
-                  setIsAutoPlaying(false);
-                  setActiveIndex(index);
-                }}
-                className={`relative shrink-0 w-28 sm:w-36 h-20 rounded-lg overflow-hidden border-2 transition-all cursor-pointer ${
-                  isActive 
-                    ? 'border-[#0D919C] shadow-sm scale-102' 
-                    : 'border-[#E5E5E5] opacity-75 hover:opacity-100 hover:border-neutral-300'
-                }`}
-              >
-                <img
-                  src={photo.src}
-                  alt={photo.title}
-                  className="w-full h-full object-cover"
-                  referrerPolicy="no-referrer"
-                />
-                <div className="absolute inset-0 bg-black/20" />
-                <span className="absolute bottom-1 left-1 right-1 text-[10px] text-white font-bold truncate bg-black/60 px-1 py-0.5 rounded-[3px]">
-                  {photo.angle}
-                </span>
-              </button>
-            );
-          })}
         </div>
       </div>
 

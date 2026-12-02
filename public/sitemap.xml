@@ -1,15 +1,128 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://parkedrive.com/</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://parkedrive.com/logo/pakedrive_logo_3d.jpg</image:loc>
+      <image:title>PAK E DRIVE - Rent A Car Karachi Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/corolla_altis.jpg</image:loc>
+      <image:title>Toyota Corolla Altis Grande Rental Karachi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/fortuner_legender.jpg</image:loc>
+      <image:title>Toyota Fortuner Legender Rental Karachi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/land_cruiser_v8.jpg</image:loc>
+      <image:title>Toyota Land Cruiser V8 Rental Pakistan</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://parkedrive.com/fleet</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/bulletproof_v8_b6.jpg</image:loc>
+      <image:title>Bulletproof Land Cruiser V8 B6+ Armored Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/bulletproof_prado_b6.jpg</image:loc>
+      <image:title>Bulletproof Toyota Prado B6+ Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/bulletproof_fortuner_b6.jpg</image:loc>
+      <image:title>Bulletproof Toyota Fortuner B6+ Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/bulletproof_revo_b6.jpg</image:loc>
+      <image:title>Bulletproof Hilux Revo B6+ Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/toyota_prado.jpg</image:loc>
+      <image:title>Toyota Land Cruiser Prado TX Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/hilux_revo.jpg</image:loc>
+      <image:title>Toyota Hilux Revo Rocco 4x4 Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/honda_civic.jpg</image:loc>
+      <image:title>Honda Civic RS Turbo Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/hiace_grand_cabin.jpg</image:loc>
+      <image:title>Toyota HiAce Grand Cabin 14-Seater Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/oshan_x7.jpg</image:loc>
+      <image:title>Changan Oshan X7 FutureSense 7-Seater Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/audi_wedding.jpg</image:loc>
+      <image:title>Audi A6 Bridal Wedding Car Rental Karachi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/copen_convertible.jpg</image:loc>
+      <image:title>Daihatsu Copen Convertible Wedding Car Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/toyota_noah.jpg</image:loc>
+      <image:title>Toyota Noah 7-Seater MPV Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/toyota_yaris.jpg</image:loc>
+      <image:title>Toyota Yaris ATIV Rental Karachi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/suzuki_alto.jpg</image:loc>
+      <image:title>Suzuki Alto VXL AGS Economical Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/honda_brv.jpg</image:loc>
+      <image:title>Honda BR-V 7-Seater Family Crossover Rental</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://parkedrive.com/cars/changan_karvaan.jpg</image:loc>
+      <image:title>Changan Karvaan Plus 7-Seater Van Rental</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://parkedrive.com/services</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://parkedrive.com/routes</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://parkedrive.com/about</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://parkedrive.com/contact</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://parkedrive.com/privacy-policy</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
 </urlset>

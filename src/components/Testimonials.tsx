@@ -47,7 +47,12 @@ export const Testimonials: React.FC = () => {
             >
               <div>
                 {/* 5 Stars styled with #441414 as requested in Selector 30 */}
-                <div className="flex items-center gap-1 mb-3">
+                <div
+                  style={{
+                    color: item.id === '1' ? '#000000' : item.id === '2' ? '#0f0e0e' : undefined,
+                  }}
+                  className="flex items-center gap-1 mb-3"
+                >
                   {[...Array(item.rating)].map((_, i) => (
                     <Star key={i} className="w-4 h-4 fill-[#441414] text-[#441414]" />
                   ))}

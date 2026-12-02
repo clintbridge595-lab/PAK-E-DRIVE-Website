@@ -150,10 +150,10 @@ export const HeroCarousel: React.FC<HeroCarouselProps> = ({
             
             <div className="relative w-full max-w-[460px] flex flex-col items-center justify-center">
               
-              {/* 3D Floating Stage with clean circular containment - zero white background */}
+              {/* Centered Static Stage with clean circular containment */}
               <div 
                 onClick={handleCarClick}
-                className="relative z-10 w-[290px] h-[290px] sm:w-[390px] sm:h-[390px] cursor-pointer group flex items-center justify-center animate-float-3d"
+                className="relative z-10 w-[290px] h-[290px] sm:w-[390px] sm:h-[390px] cursor-pointer group flex items-center justify-center"
               >
                 {/* Circle Boundary Ring */}
                 <div 
@@ -164,31 +164,25 @@ export const HeroCarousel: React.FC<HeroCarouselProps> = ({
                     WebkitClipPath: 'circle(50% at 50% 50%)',
                   }}
                 >
-                  {/* Internal 3D Portal for Pak E Drive Real Cars */}
+                  {/* Internal Portal for Pak E Drive Real Cars */}
                   <div 
-                    className="relative w-full h-full rounded-full overflow-hidden isolate flex items-center justify-center bg-neutral-900"
+                    className="relative w-full h-full rounded-full overflow-hidden isolate flex items-center justify-center bg-white"
                     style={{
                       clipPath: 'circle(50% at 50% 50%)',
                       WebkitClipPath: 'circle(50% at 50% 50%)',
                     }}
                   >
-                    {/* Subtle internal radial light for 3D depth */}
-                    <div className="absolute inset-0 z-10 pointer-events-none rounded-full bg-radial from-white/10 via-transparent to-black/40" />
-
-                    {/* Real Pak E Drive Fleet Images smoothly sliding inside the circle */}
+                    {/* Real Pak E Drive Fleet Images centered cleanly inside the circle */}
                     {PAKEDRIVE_REAL_CARS.map((car, idx) => {
                       const isActive = idx === currentIndex;
-                      const isPrev = idx === (currentIndex - 1 + PAKEDRIVE_REAL_CARS.length) % PAKEDRIVE_REAL_CARS.length;
                       
                       return (
                         <div
                           key={car.id}
-                          className={`absolute inset-0 w-full h-full rounded-full overflow-hidden transition-all duration-700 ease-in-out ${
+                          className={`absolute inset-0 w-full h-full rounded-full overflow-hidden flex items-center justify-center p-5 sm:p-7 transition-opacity duration-500 ease-in-out ${
                             isActive
-                              ? 'opacity-100 translate-x-0 scale-100 pointer-events-auto'
-                              : isPrev
-                              ? 'opacity-0 -translate-x-16 scale-95 pointer-events-none'
-                              : 'opacity-0 translate-x-16 scale-95 pointer-events-none'
+                              ? 'opacity-100 pointer-events-auto'
+                              : 'opacity-0 pointer-events-none'
                           }`}
                           style={{
                             clipPath: 'circle(50% at 50% 50%)',
@@ -198,7 +192,7 @@ export const HeroCarousel: React.FC<HeroCarouselProps> = ({
                           <img
                             src={car.image}
                             alt={car.name}
-                            className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-108"
+                            className="w-full h-full object-contain object-center rounded-xl"
                             draggable={false}
                             referrerPolicy="no-referrer"
                           />
@@ -227,9 +221,9 @@ export const HeroCarousel: React.FC<HeroCarouselProps> = ({
                 </button>
               </div>
 
-              {/* Ground Oval 3D Shadow underneath the floating circle */}
+              {/* Ground Oval Shadow underneath the circle */}
               <div 
-                className="w-3/4 h-5 sm:h-6 bg-black/35 rounded-full blur-md mt-4 animate-shadow-pulse pointer-events-none"
+                className="w-3/4 h-5 sm:h-6 bg-black/20 rounded-full blur-md mt-4 pointer-events-none"
               />
 
               {/* Cycler pagination indicator dots (badge pill removed as requested) */}

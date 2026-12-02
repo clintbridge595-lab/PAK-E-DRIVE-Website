@@ -156,7 +156,7 @@ export const FleetGrid: React.FC<FleetGridProps> = ({
               fontFamily: 'Georgia, serif',
               fontSize: '30px',
               backgroundColor: '#ffffff',
-              color: '#4d7a7d',
+              color: '#364242',
             }}
             className="tracking-tight"
           >
@@ -325,11 +325,11 @@ export const FleetGrid: React.FC<FleetGridProps> = ({
               className="bg-white rounded-xl border border-[#E5E5E5] shadow-xs hover:shadow-md transition-all duration-300 flex flex-col overflow-hidden group font-sans"
             >
               {/* Car image on top - Seamless Pure White Background */}
-              <div className="relative h-52 sm:h-56 w-full bg-white overflow-hidden flex items-center justify-center">
+              <div className="relative h-52 sm:h-56 w-full bg-white overflow-hidden flex items-center justify-center p-2">
                 <img
                   src={vehicle.image}
                   alt={vehicle.name}
-                  className="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-contain object-center"
                   referrerPolicy="no-referrer"
                 />
               </div>

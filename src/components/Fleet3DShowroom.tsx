@@ -179,7 +179,7 @@ export const Fleet3DShowroom: React.FC<Fleet3DShowroomProps> = ({ onOpenSpecs })
                 <img
                   src={vehicle.image}
                   alt={vehicle.name}
-                  className="w-9 h-6 object-cover rounded-[4px]"
+                  className="w-10 h-7 object-contain object-center bg-white rounded-[4px]"
                   referrerPolicy="no-referrer"
                 />
                 <span className="text-xs truncate max-w-[130px]">{vehicle.name}</span>

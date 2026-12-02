@@ -59,39 +59,39 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenBooking }) => 
             </h3>
             <ul className="space-y-2.5 text-xs text-neutral-600 font-medium">
               <li>
-                <button onClick={() => handleNav('home')} className="hover:text-[#0D919C] transition-colors cursor-pointer">
+                <a href="/" onClick={(e) => { e.preventDefault(); handleNav('home'); }} className="hover:text-[#0D919C] transition-colors cursor-pointer">
                   Home
-                </button>
+                </a>
               </li>
               <li>
-                <button onClick={() => handleNav('about')} className="hover:text-[#0D919C] transition-colors cursor-pointer">
+                <a href="/about" onClick={(e) => { e.preventDefault(); handleNav('about'); }} className="hover:text-[#0D919C] transition-colors cursor-pointer">
                   About Us
-                </button>
+                </a>
               </li>
               <li>
-                <button onClick={() => handleNav('fleet')} className="hover:text-[#0D919C] transition-colors cursor-pointer">
+                <a href="/fleet" onClick={(e) => { e.preventDefault(); handleNav('fleet'); }} className="hover:text-[#0D919C] transition-colors cursor-pointer">
                   Our Fleet &amp; Rates
-                </button>
+                </a>
               </li>
               <li>
-                <button onClick={() => handleNav('services')} className="hover:text-[#0D919C] transition-colors cursor-pointer">
+                <a href="/services" onClick={(e) => { e.preventDefault(); handleNav('services'); }} className="hover:text-[#0D919C] transition-colors cursor-pointer">
                   All Services
-                </button>
+                </a>
               </li>
               <li>
-                <button onClick={() => handleNav('routes')} className="hover:text-[#0D919C] transition-colors cursor-pointer">
+                <a href="/routes" onClick={(e) => { e.preventDefault(); handleNav('routes'); }} className="hover:text-[#0D919C] transition-colors cursor-pointer">
                   Intercity Routes
-                </button>
+                </a>
               </li>
               <li>
-                <button onClick={() => handleNav('contact')} className="hover:text-[#0D919C] transition-colors cursor-pointer">
+                <a href="/contact" onClick={(e) => { e.preventDefault(); handleNav('contact'); }} className="hover:text-[#0D919C] transition-colors cursor-pointer">
                   Contact &amp; Location
-                </button>
+                </a>
               </li>
               <li>
-                <button onClick={() => handleNav('privacy')} className="hover:text-[#0D919C] transition-colors text-[#0D919C] font-bold cursor-pointer">
+                <a href="/privacy-policy" onClick={(e) => { e.preventDefault(); handleNav('privacy'); }} className="hover:text-[#0D919C] transition-colors text-[#0D919C] font-bold cursor-pointer">
                   Privacy Policy
-                </button>
+                </a>
               </li>
             </ul>
           </div>
@@ -189,12 +189,16 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenBooking }) => 
           <div className="flex flex-wrap items-center gap-2">
             <span>&copy; 2026 PAK E DRIVE — Rent A Car. All rights reserved.</span>
             <span>•</span>
-            <button
-              onClick={() => handleNav('privacy')}
+            <a
+              href="/privacy-policy"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNav('privacy');
+              }}
               className="text-[#0D919C] hover:underline font-semibold cursor-pointer"
             >
               Privacy Policy
-            </button>
+            </a>
           </div>
           <div className="flex items-center gap-2 text-xs">
             <span>Karachi • Hyderabad • Lahore • Islamabad</span>

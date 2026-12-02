@@ -117,11 +117,11 @@ export const GrandCabinHighlight: React.FC<GrandCabinHighlightProps> = ({ onOpen
 
           {/* Right Visual Image */}
           <div className="lg:col-span-6 relative">
-            <div className="relative rounded-2xl overflow-hidden border border-[#E5E5E5] shadow-xs bg-neutral-100">
+            <div className="relative rounded-2xl overflow-hidden border border-[#E5E5E5] shadow-xs bg-white h-72 sm:h-88 flex items-center justify-center p-4">
               <img
                 src="/cars/hiace_grand_cabin.jpg"
                 alt="Toyota HiAce Grand Cabin"
-                className="w-full h-72 sm:h-88 object-cover"
+                className="w-full h-full object-contain object-center"
                 referrerPolicy="no-referrer"
               />
               <div className="absolute top-3 left-3 bg-[#0D919C] text-white text-xs font-bold px-3 py-1 rounded-[5px] shadow-xs">

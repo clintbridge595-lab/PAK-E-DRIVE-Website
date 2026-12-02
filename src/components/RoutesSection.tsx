@@ -95,11 +95,11 @@ export const RoutesSection: React.FC<RoutesSectionProps> = ({
                 className="bg-white rounded-xl border border-[#E5E5E5] overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col justify-between font-sans"
               >
                 {/* Image - Span removed as requested in Selector 16 */}
-                <div className="relative h-48 w-full bg-neutral-100 overflow-hidden">
+                <div className="relative h-48 w-full bg-white border-b border-[#E5E5E5] overflow-hidden flex items-center justify-center p-2">
                   <img
                     src={route.image}
                     alt={route.name}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-contain object-center"
                     referrerPolicy="no-referrer"
                   />
                 </div>
@@ -176,11 +176,11 @@ export const RoutesSection: React.FC<RoutesSectionProps> = ({
               {/* Right Column: Detailed Corridor Card */}
               <div className="lg:col-span-7 bg-white rounded-xl border border-[#E5E5E5] p-6 shadow-xs">
                 {/* Route Image Banner */}
-                <div className="h-56 sm:h-64 w-full rounded-lg overflow-hidden mb-6 bg-neutral-100">
+                <div className="h-56 sm:h-64 w-full rounded-lg overflow-hidden mb-6 bg-white border border-[#E5E5E5] flex items-center justify-center p-3">
                   <img
                     src={selectedRoute.image}
                     alt={selectedRoute.name}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-contain object-center"
                     referrerPolicy="no-referrer"
                   />
                 </div>

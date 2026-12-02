@@ -12,7 +12,8 @@
     <meta name="geo.placename" content="Karachi" />
     <meta name="geo.position" content="24.8607;67.0011" />
     <meta name="ICBM" content="24.8607, 67.0011" />
-    <link rel="canonical" href="https://www.parkedrive.com/" />
+    <link rel="canonical" href="https://parkedrive.com/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260914b" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20260914b" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=20260914b" />
@@ -23,14 +24,14 @@
     <meta property="og:site_name" content="PAK E DRIVE - Parkedrive Rent A Car" />
     <meta property="og:title" content="PAK E DRIVE - Parkedrive | Rent A Car Karachi | Go Back Rental Car Pakistan" />
     <meta property="og:description" content="Official Chauffeur & Executive Fleet on parkedrive.com in Karachi, Rawalpindi, Islamabad & All Pakistan. Premium Go Back rental cars, luxury SUVs, bulletproof B6+ vehicles, and wedding car rentals." />
-    <meta property="og:url" content="https://www.parkedrive.com/" />
+    <meta property="og:url" content="https://parkedrive.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_PK" />
-    <meta property="og:image" content="https://www.parkedrive.com/logo/pakedrive_logo_3d.jpg" />
+    <meta property="og:image" content="https://parkedrive.com/logo/pakedrive_logo_3d.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="PAK E DRIVE - Parkedrive | Rent A Car Karachi | Go Back Rental Car" />
     <meta name="twitter:description" content="Official Chauffeur & Executive Fleet on parkedrive.com in Karachi, Rawalpindi, Islamabad & All Pakistan. Premium Go Back rental cars, luxury SUVs, bulletproof B6+ vehicles, and wedding car rentals." />
-    <meta name="twitter:image" content="https://www.parkedrive.com/logo/pakedrive_logo_3d.jpg" />
+    <meta name="twitter:image" content="https://parkedrive.com/logo/pakedrive_logo_3d.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -40,16 +41,37 @@
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "WebSite",
+          "@id": "https://parkedrive.com/#website",
+          "url": "https://parkedrive.com/",
+          "name": "PAK E DRIVE - Parkedrive Rent A Car",
+          "inLanguage": "en-PK"
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://parkedrive.com/#navigation",
+          "name": "Main Site Pages",
+          "itemListElement": [
+            { "@type": "SiteNavigationElement", "position": 1, "name": "Home", "url": "https://parkedrive.com/" },
+            { "@type": "SiteNavigationElement", "position": 2, "name": "Our Fleet & Rates", "url": "https://parkedrive.com/fleet" },
+            { "@type": "SiteNavigationElement", "position": 3, "name": "Services", "url": "https://parkedrive.com/services" },
+            { "@type": "SiteNavigationElement", "position": 4, "name": "Intercity Routes", "url": "https://parkedrive.com/routes" },
+            { "@type": "SiteNavigationElement", "position": 5, "name": "About Us", "url": "https://parkedrive.com/about" },
+            { "@type": "SiteNavigationElement", "position": 6, "name": "Contact Us", "url": "https://parkedrive.com/contact" },
+            { "@type": "SiteNavigationElement", "position": 7, "name": "Privacy Policy", "url": "https://parkedrive.com/privacy-policy" }
+          ]
+        },
+        {
           "@type": "AutoRental",
-          "@id": "https://www.parkedrive.com/#autorental",
+          "@id": "https://parkedrive.com/#autorental",
           "name": "PAK E DRIVE - Parkedrive Rent A Car",
           "alternateName": ["Parkedrive", "Parkedrive Rent A Car", "PAK E DRIVE", "Go Back Rental Car Pakistan", "Parkedrive.com"],
-          "url": "https://www.parkedrive.com/",
-          "logo": "https://www.parkedrive.com/logo/pakedrive_logo_3d.jpg",
-          "image": "https://www.parkedrive.com/logo/pakedrive_logo_3d.jpg",
+          "url": "https://parkedrive.com/",
+          "logo": "https://parkedrive.com/logo/pakedrive_logo_3d.jpg",
+          "image": "https://parkedrive.com/logo/pakedrive_logo_3d.jpg",
           "description": "Official Chauffeur & Executive Fleet in Karachi, Rawalpindi, Islamabad & All Pakistan on parkedrive.com. Offering Go Back rental cars, Land Cruiser V8, Prado TX, Fortuner Legender, Grand Cabin, and armored bulletproof vehicles.",
           "telephone": "+92-300-2512201",
-          "priceRange": "PKR 4,000 - PKR 80,000",
+          "priceRange": "PKR 4,000 - PKR 90,000",
           "currenciesAccepted": "PKR",
           "paymentAccepted": "Cash, Bank Transfer",
           "address": {
@@ -88,7 +110,7 @@
         },
         {
           "@type": "FAQPage",
-          "@id": "https://www.parkedrive.com/#faq",
+          "@id": "https://parkedrive.com/#faq",
           "mainEntity": [
             {
               "@type": "Question",

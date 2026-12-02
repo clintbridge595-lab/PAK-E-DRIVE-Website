@@ -29,30 +29,29 @@ export const SpecsModal: React.FC<SpecsModalProps> = ({ vehicle, onClose }) => {
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header Image */}
-        <div className="relative h-48 sm:h-56 bg-neutral-900 overflow-hidden">
+        <div className="relative h-52 sm:h-60 bg-white overflow-hidden flex items-center justify-center border-b border-[#E5E5E5] p-3">
           <img
             src={vehicle.image}
             alt={vehicle.name}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain object-center"
             referrerPolicy="no-referrer"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
-          
           <button
             onClick={onClose}
-            className="absolute top-3 right-3 w-8 h-8 rounded-full bg-black/60 hover:bg-black text-white flex items-center justify-center cursor-pointer transition-colors"
+            className="absolute top-3 right-3 w-8 h-8 rounded-full bg-neutral-900/80 hover:bg-black text-white flex items-center justify-center cursor-pointer transition-colors"
             aria-label="Close specifications modal"
           >
             <X className="w-5 h-5" />
           </button>
+        </div>
 
-          <div className="absolute bottom-4 left-4 right-4 text-white">
-            <span className="inline-block bg-[#0D919C] text-white text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-[4px] tracking-wider mb-1">
-              {vehicle.category}
-            </span>
-            <h2 className="text-xl sm:text-2xl font-bold">{vehicle.name}</h2>
-            <p className="text-xs text-neutral-200 font-normal">{vehicle.subtitle}</p>
-          </div>
+        {/* Title Header Bar */}
+        <div className="px-5 sm:px-6 pt-4 pb-3 border-b border-[#E5E5E5] bg-neutral-50/70">
+          <span className="inline-block bg-[#0D919C] text-white text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-[4px] tracking-wider mb-1">
+            {vehicle.category}
+          </span>
+          <h2 className="text-xl sm:text-2xl font-bold text-[#111111]">{vehicle.name}</h2>
+          <p className="text-xs text-neutral-600 font-normal">{vehicle.subtitle}</p>
         </div>
 
         {/* Body Content */}

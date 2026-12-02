@@ -32,15 +32,19 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenB
         <nav className="hidden lg:flex items-center space-x-6 text-[13px] font-semibold text-[#111111]">
           
           {/* Home */}
-          <button
-            onClick={() => handleNavClick('home')}
+          <a
+            href="/"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNavClick('home');
+            }}
             style={{ fontFamily: 'Georgia, serif', fontStyle: 'italic' }}
             className={`py-2 transition-colors cursor-pointer ${
               currentPage === 'home' ? 'text-[#B91C1C] font-bold' : 'hover:text-[#B91C1C]'
             }`}
           >
             Home
-          </button>
+          </a>
 
           {/* About us with dropdown */}
           <div 
@@ -48,8 +52,12 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenB
             onMouseEnter={() => setActiveDropdown('about')}
             onMouseLeave={() => setActiveDropdown(null)}
           >
-            <button
-              onClick={() => handleNavClick('about')}
+            <a
+              href="/about"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick('about');
+              }}
               style={{ fontFamily: 'Times New Roman, serif', fontStyle: 'italic' }}
               className={`flex items-center gap-1 transition-colors cursor-pointer ${
                 currentPage === 'about' ? 'text-[#B91C1C] font-bold' : 'hover:text-[#B91C1C]'
@@ -57,28 +65,40 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenB
             >
               <span>About us</span>
               <ChevronDown className="w-3.5 h-3.5 text-neutral-500" />
-            </button>
+            </a>
 
             {activeDropdown === 'about' && (
               <div className="absolute top-full left-0 w-48 bg-white border border-neutral-200 rounded-lg shadow-lg py-2 z-50 animate-fadeIn text-xs">
-                <button
-                  onClick={() => handleNavClick('about')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
+                <a
+                  href="/about"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('about');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
                 >
                   Who We Are
-                </button>
-                <button
-                  onClick={() => handleNavClick('about')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
+                </a>
+                <a
+                  href="/about"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('about');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
                 >
                   Why Choose Us
-                </button>
-                <button
-                  onClick={() => handleNavClick('about')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
+                </a>
+                <a
+                  href="/about"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('about');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
                 >
                   Fleet Standards
-                </button>
+                </a>
               </div>
             )}
           </div>
@@ -89,8 +109,12 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenB
             onMouseEnter={() => setActiveDropdown('services')}
             onMouseLeave={() => setActiveDropdown(null)}
           >
-            <button
-              onClick={() => handleNavClick('services')}
+            <a
+              href="/services"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick('services');
+              }}
               style={{ fontFamily: 'Georgia, serif', fontStyle: 'italic' }}
               className={`flex items-center gap-1 transition-colors cursor-pointer ${
                 currentPage === 'services' ? 'text-[#B91C1C] font-bold' : 'hover:text-[#B91C1C]'
@@ -98,34 +122,50 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenB
             >
               <span>Services</span>
               <ChevronDown className="w-3.5 h-3.5 text-neutral-500" />
-            </button>
+            </a>
 
             {activeDropdown === 'services' && (
               <div className="absolute top-full left-0 w-52 bg-white border border-neutral-200 rounded-lg shadow-lg py-2 z-50 animate-fadeIn text-xs">
-                <button
-                  onClick={() => handleNavClick('services')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
+                <a
+                  href="/services"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('services');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
                 >
                   Chauffeur Drive Services
-                </button>
-                <button
-                  onClick={() => handleNavClick('services')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
+                </a>
+                <a
+                  href="/services"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('services');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
                 >
                   Self-Drive Daily &amp; Monthly
-                </button>
-                <button
-                  onClick={() => handleNavClick('services')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
+                </a>
+                <a
+                  href="/services"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('services');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
                 >
                   Wedding &amp; VIP Barat Protocol
-                </button>
-                <button
-                  onClick={() => handleNavClick('services')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
+                </a>
+                <a
+                  href="/services"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('services');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
                 >
                   Airport Pick &amp; Drop
-                </button>
+                </a>
               </div>
             )}
           </div>
@@ -136,8 +176,12 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenB
             onMouseEnter={() => setActiveDropdown('fleet')}
             onMouseLeave={() => setActiveDropdown(null)}
           >
-            <button
-              onClick={() => handleNavClick('fleet')}
+            <a
+              href="/fleet"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick('fleet');
+              }}
               style={{ fontFamily: 'Georgia, serif', fontStyle: 'italic' }}
               className={`flex items-center gap-1 transition-colors cursor-pointer ${
                 currentPage === 'fleet' ? 'text-[#B91C1C] font-bold' : 'hover:text-[#B91C1C]'
@@ -145,48 +189,68 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenB
             >
               <span>Vehicles</span>
               <ChevronDown className="w-3.5 h-3.5 text-neutral-500" />
-            </button>
+            </a>
 
             {activeDropdown === 'fleet' && (
               <div className="absolute top-full left-0 w-52 bg-white border border-neutral-200 rounded-lg shadow-lg py-2 z-50 animate-fadeIn text-xs">
-                <button
-                  onClick={() => handleNavClick('fleet')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
+                <a
+                  href="/fleet"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('fleet');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
                 >
                   Luxury SUVs &amp; Prado / V8
-                </button>
-                <button
-                  onClick={() => handleNavClick('fleet')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
+                </a>
+                <a
+                  href="/fleet"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('fleet');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
                 >
                   Sedans (Corolla / Civic / Yaris)
-                </button>
-                <button
-                  onClick={() => handleNavClick('fleet')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
+                </a>
+                <a
+                  href="/fleet"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('fleet');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
                 >
                   Bulletproof B6+ Armored
-                </button>
-                <button
-                  onClick={() => handleNavClick('fleet')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
+                </a>
+                <a
+                  href="/fleet"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('fleet');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#B91C1C] transition-colors"
                 >
                   14-Seater Grand Cabin Vans
-                </button>
+                </a>
               </div>
             )}
           </div>
 
           {/* Routes */}
-          <button
-            onClick={() => handleNavClick('routes')}
+          <a
+            href="/routes"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNavClick('routes');
+            }}
             style={{ fontFamily: 'Times New Roman, serif', fontStyle: 'italic' }}
             className={`py-2 transition-colors cursor-pointer ${
               currentPage === 'routes' ? 'text-[#C8102E] font-bold' : 'hover:text-[#C8102E]'
             }`}
           >
             Routes
-          </button>
+          </a>
 
           {/* Resources with dropdown (DEINFA Style) */}
           <div 
@@ -195,6 +259,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenB
             onMouseLeave={() => setActiveDropdown(null)}
           >
             <button
+              type="button"
               className="flex items-center gap-1 transition-colors cursor-pointer hover:text-[#C8102E]"
             >
               <span>Resources</span>
@@ -203,51 +268,69 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenB
 
             {activeDropdown === 'resources' && (
               <div className="absolute top-full left-0 w-44 bg-white border border-neutral-200 rounded-lg shadow-lg py-2 z-50 animate-fadeIn text-xs">
-                <button
-                  onClick={() => {
+                <a
+                  href="/#testimonials-section"
+                  onClick={(e) => {
+                    e.preventDefault();
                     handleNavClick('home');
                     setTimeout(() => {
                       document.getElementById('testimonials-section')?.scrollIntoView({ behavior: 'smooth' });
                     }, 100);
                   }}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#C8102E] transition-colors"
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#C8102E] transition-colors"
                 >
                   Testimonials
-                </button>
-                <button
-                  onClick={() => handleNavClick('services')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#C8102E] transition-colors"
+                </a>
+                <a
+                  href="/services"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('services');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#C8102E] transition-colors"
                 >
                   FAQs
-                </button>
-                <button
-                  onClick={() => handleNavClick('about')}
-                  className="w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#C8102E] transition-colors"
+                </a>
+                <a
+                  href="/about"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('about');
+                  }}
+                  className="block w-full text-left px-4 py-2 hover:bg-neutral-50 hover:text-[#C8102E] transition-colors"
                 >
                   Fleet Guide &amp; Blogs
-                </button>
+                </a>
               </div>
             )}
           </div>
 
           {/* Clientele */}
-          <button
-            onClick={() => handleNavClick('about')}
+          <a
+            href="/about"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNavClick('about');
+            }}
             className="py-2 transition-colors cursor-pointer hover:text-[#C8102E]"
           >
             Clientele
-          </button>
+          </a>
 
           {/* Contact Us */}
-          <button
-            onClick={() => handleNavClick('contact')}
+          <a
+            href="/contact"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNavClick('contact');
+            }}
             style={{ fontFamily: 'Georgia, serif', fontStyle: 'italic' }}
             className={`py-2 transition-colors cursor-pointer ${
               currentPage === 'contact' ? 'text-[#C8102E] font-bold' : 'hover:text-[#C8102E]'
             }`}
           >
             Contact Us
-          </button>
+          </a>
 
         </nav>
 
@@ -293,16 +376,20 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenB
       {mobileMenuOpen && (
         <div className="lg:hidden border-t border-neutral-200 bg-white px-4 pt-3 pb-6 space-y-2 shadow-lg animate-fadeIn text-sm">
           {[
-            { id: 'home' as NavPage, label: 'Home', style: { fontFamily: 'Georgia, serif', fontStyle: 'italic' } },
-            { id: 'about' as NavPage, label: 'About Us', style: { fontFamily: 'Times New Roman, serif', fontStyle: 'italic' } },
-            { id: 'services' as NavPage, label: 'Services', style: { fontFamily: 'Georgia, serif', fontStyle: 'italic' } },
-            { id: 'fleet' as NavPage, label: 'Vehicles & Fleet', style: { fontFamily: 'Georgia, serif', fontStyle: 'italic' } },
-            { id: 'routes' as NavPage, label: 'Intercity Routes', style: { fontFamily: 'Times New Roman, serif', fontStyle: 'italic' } },
-            { id: 'contact' as NavPage, label: 'Contact Us', style: { fontFamily: 'Georgia, serif', fontStyle: 'italic' } },
+            { id: 'home' as NavPage, href: '/', label: 'Home', style: { fontFamily: 'Georgia, serif', fontStyle: 'italic' } },
+            { id: 'about' as NavPage, href: '/about', label: 'About Us', style: { fontFamily: 'Times New Roman, serif', fontStyle: 'italic' } },
+            { id: 'services' as NavPage, href: '/services', label: 'Services', style: { fontFamily: 'Georgia, serif', fontStyle: 'italic' } },
+            { id: 'fleet' as NavPage, href: '/fleet', label: 'Vehicles & Fleet', style: { fontFamily: 'Georgia, serif', fontStyle: 'italic' } },
+            { id: 'routes' as NavPage, href: '/routes', label: 'Intercity Routes', style: { fontFamily: 'Times New Roman, serif', fontStyle: 'italic' } },
+            { id: 'contact' as NavPage, href: '/contact', label: 'Contact Us', style: { fontFamily: 'Georgia, serif', fontStyle: 'italic' } },
           ].map((item) => (
-            <button
+            <a
               key={item.id}
-              onClick={() => handleNavClick(item.id)}
+              href={item.href}
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick(item.id);
+              }}
               style={item.style}
               className={`block w-full text-left py-2.5 px-3 rounded-md font-semibold transition-colors ${
                 currentPage === item.id
@@ -311,7 +398,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, onOpenB
               }`}
             >
               {item.label}
-            </button>
+            </a>
           ))}
           <div className="pt-3">
             <button

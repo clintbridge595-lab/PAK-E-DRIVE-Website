@@ -86,15 +86,17 @@ export const AboutUsPage: React.FC<AboutUsPageProps> = ({ onOpenBooking }) => {
 
           {/* Right Image */}
           <div className="lg:col-span-6 relative">
-            <div className="relative rounded-2xl overflow-hidden shadow-xs border border-[#E5E5E5] bg-neutral-100">
-              <img
-                src="/cars/land_cruiser_v8.jpg"
-                alt="Executive Chauffeur Vehicle"
-                className="w-full h-80 sm:h-96 object-cover"
-                referrerPolicy="no-referrer"
-              />
+            <div className="relative rounded-2xl overflow-hidden shadow-xs border border-[#E5E5E5] bg-white">
+              <div className="h-64 sm:h-76 w-full flex items-center justify-center p-4">
+                <img
+                  src="/cars/land_cruiser_v8.jpg"
+                  alt="Executive Chauffeur Vehicle"
+                  className="w-full h-full object-contain object-center"
+                  referrerPolicy="no-referrer"
+                />
+              </div>
 
-              <div className="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-xs p-3.5 rounded-xl border border-[#E5E5E5] text-[#222222] shadow-sm">
+              <div className="m-4 mt-0 bg-neutral-50 p-3.5 rounded-xl border border-[#E5E5E5] text-[#222222]">
                 <div className="text-xs font-bold uppercase tracking-wider text-[#0D919C]">
                   Transparent Rates Guaranteed
                 </div>

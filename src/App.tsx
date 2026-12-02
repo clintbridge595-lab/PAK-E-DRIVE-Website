@@ -73,6 +73,87 @@ export default function App() {
     };
   }, []);
 
+  const PAGE_SEO: Record<NavPage, { title: string; description: string; path: string }> = {
+    home: {
+      title: 'PAK E DRIVE - Parkedrive | Rent A Car Karachi & Pakistan',
+      description:
+        'Official Chauffeur & Executive Fleet on parkedrive.com in Karachi, Rawalpindi, Islamabad & All Pakistan. Luxury SUVs, sedans, bulletproof B6+ & wedding cars.',
+      path: '/',
+    },
+    fleet: {
+      title: 'Our Fleet & Rates | PAK E DRIVE - Corolla, Prado, Fortuner & B6+',
+      description:
+        'Browse PAK E DRIVE verified fleet and transparent Karachi local and intercity rates: Corolla, Civic, BR-V, Prado, Fortuner, Land Cruiser V8, Audi A6 & B6+ armored cars.',
+      path: '/fleet',
+    },
+    services: {
+      title: 'Car Rental Services | Chauffeur, Wedding, Corporate & Airport - PAK E DRIVE',
+      description:
+        'Book chauffeur-driven car rentals, decorated bridal wedding cars, VIP corporate fleet, airport transfers, and 14-seater Grand Cabin family travel across Pakistan.',
+      path: '/services',
+    },
+    routes: {
+      title: 'Intercity Routes & Motorway Fares | Karachi to Lahore & Islamabad',
+      description:
+        'Fixed-rate intercity highway & motorway chauffeur transfers from Karachi to Hyderabad, Sukkur, Multan, Faisalabad, Lahore, Rawalpindi, Islamabad & Northern Areas.',
+      path: '/routes',
+    },
+    about: {
+      title: 'About Us | PAK E DRIVE - Trusted Rent A Car in Karachi & Pakistan',
+      description:
+        'Learn about PAK E DRIVE (parkedrive.com), our 100% inspected vehicles, CNIC-verified chauffeurs, 5.0-star customer service, and 24/7 dispatch across Pakistan.',
+      path: '/about',
+    },
+    contact: {
+      title: 'Contact & 24/7 Booking Desk | PAK E DRIVE Karachi',
+      description:
+        'Contact PAK E DRIVE in Karachi via WhatsApp or phone (+92 315 2292493 / +92 300 2512201) for instant car rental quotes, airport pickups, and VIP protocol.',
+      path: '/contact',
+    },
+    privacy: {
+      title: 'Privacy Policy | PAK E DRIVE - Rent A Car Pakistan',
+      description:
+        'Official Privacy Policy for PAK E DRIVE covering customer booking verification, chauffeur safety standards, and data protection across Pakistan.',
+      path: '/privacy-policy',
+    },
+  };
+
+  useEffect(() => {
+    const seo = PAGE_SEO[currentPage] || PAGE_SEO.home;
+    document.title = seo.title;
+
+    const setMeta = (selector: string, attr: 'name' | 'property', key: string, content: string) => {
+      let el = document.querySelector<HTMLMetaElement>(selector);
+      if (!el) {
+        el = document.createElement('meta');
+        el.setAttribute(attr, key);
+        document.head.appendChild(el);
+      }
+      el.setAttribute('content', content);
+    };
+
+    const currentOrigin =
+      typeof window !== 'undefined' && window.location.origin ? window.location.origin : 'https://parkedrive.com';
+    const currentPath =
+      typeof window !== 'undefined' && window.location.pathname ? window.location.pathname : seo.path;
+    const canonicalUrl = `${currentOrigin}${currentPath === '/' ? '/' : currentPath.replace(/\/+$/, '')}`;
+
+    setMeta('meta[name="description"]', 'name', 'description', seo.description);
+    setMeta('meta[property="og:title"]', 'property', 'og:title', seo.title);
+    setMeta('meta[property="og:description"]', 'property', 'og:description', seo.description);
+    setMeta('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
+    setMeta('meta[name="twitter:title"]', 'name', 'twitter:title', seo.title);
+    setMeta('meta[name="twitter:description"]', 'name', 'twitter:description', seo.description);
+
+    let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute('href', canonicalUrl);
+  }, [currentPage]);
+
   // Force browser tab to immediately refresh favicon and discard old black square cache
   useEffect(() => {
     try {
