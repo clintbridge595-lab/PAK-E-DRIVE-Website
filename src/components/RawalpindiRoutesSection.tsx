@@ -15,7 +15,7 @@ const KARACHI_INTERCITY_FARES: FixedRateRoute[] = [
     destination: 'Karachi to Hyderabad (M-9)',
     distance: '160 km',
     time: '2.5 Hrs',
-    corollaRate: 'Rs. 9,500',
+    corollaRate: 'Rs. 7,500 with toll & fuel (Only Drop)',
     grandCabinRate: 'Rs. 18,000',
     pradoRate: 'Rs. 25,000',
   },
@@ -23,7 +23,7 @@ const KARACHI_INTERCITY_FARES: FixedRateRoute[] = [
     destination: 'Karachi to Sukkur (M-5)',
     distance: '480 km',
     time: '6 Hrs',
-    corollaRate: 'Rs. 24,000',
+    corollaRate: 'Rs. 25,000 with toll & fuel (Only Drop)',
     grandCabinRate: 'Rs. 38,000',
     pradoRate: 'Rs. 55,000',
   },
@@ -31,7 +31,7 @@ const KARACHI_INTERCITY_FARES: FixedRateRoute[] = [
     destination: 'Karachi to Multan (M-5)',
     distance: '890 km',
     time: '10-11 Hrs',
-    corollaRate: 'Rs. 38,000',
+    corollaRate: 'Rs. 40,000 with toll & fuel (Only Drop)',
     grandCabinRate: 'Rs. 58,000',
     pradoRate: 'Rs. 85,000',
   },
@@ -39,7 +39,7 @@ const KARACHI_INTERCITY_FARES: FixedRateRoute[] = [
     destination: 'Karachi to Faisalabad (M-4)',
     distance: '1,100 km',
     time: '13-14 Hrs',
-    corollaRate: 'Rs. 46,000',
+    corollaRate: 'Rs. 50,000 with toll & fuel (Only Drop)',
     grandCabinRate: 'Rs. 68,000',
     pradoRate: 'Rs. 98,000',
   },
@@ -47,7 +47,7 @@ const KARACHI_INTERCITY_FARES: FixedRateRoute[] = [
     destination: 'Karachi to Lahore (M-5 & M-3)',
     distance: '1,215 km',
     time: '14-16 Hrs',
-    corollaRate: 'Rs. 50,000',
+    corollaRate: 'Rs. 50,000 with toll & fuel (Only Drop)',
     grandCabinRate: 'Rs. 75,000',
     pradoRate: 'Rs. 110,000',
   },
@@ -55,7 +55,7 @@ const KARACHI_INTERCITY_FARES: FixedRateRoute[] = [
     destination: 'Karachi to Rawalpindi & Islamabad (M-2)',
     distance: '1,410 km',
     time: '16-18 Hrs',
-    corollaRate: 'Rs. 58,000',
+    corollaRate: 'Rs. 70,000 with toll & fuel (Only Drop)',
     grandCabinRate: 'Rs. 85,000',
     pradoRate: 'Rs. 130,000',
   },
@@ -203,12 +203,12 @@ export const RawalpindiRoutesSection: React.FC = () => {
                     {item.destination}
                   </h3>
 
-                  <div className="mt-3 pt-3 border-t border-[#E5E5E5] flex items-center justify-between">
+                  <div className="mt-3 pt-3 border-t border-[#E5E5E5] flex items-center justify-between gap-3">
                     <div>
                       <span className="text-[10px] uppercase font-bold text-neutral-500 block">
                         Estimated Fare
                       </span>
-                      <span className="text-lg font-black text-[#111111]">
+                      <span className="text-base sm:text-lg font-black text-[#111111] leading-snug block">
                         {currentRate}
                       </span>
                     </div>

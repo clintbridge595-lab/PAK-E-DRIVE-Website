@@ -217,7 +217,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/hiace_grand_cabin.jpg',
     },
     rates: {
-      tenHoursCity: 'Rs. 11,500 / 10 Hrs',
+      tenHoursCity: 'Rs. 10,000 / 10 Hrs',
       intercityPerKm: 'Rs. 65 / km',
       dailyOrEvent: 'Rs. 15,000 / Day',
     },
@@ -291,7 +291,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/fortuner_legender.jpg',
     },
     rates: {
-      tenHoursCity: 'Rs. 16,000 / 10 Hrs',
+      tenHoursCity: 'Rs. 14,000 / 10 Hrs',
       intercityPerKm: 'Rs. 75 / km',
       dailyOrEvent: 'Rs. 18,000 / Protocol',
     },

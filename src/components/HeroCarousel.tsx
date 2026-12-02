@@ -111,13 +111,14 @@ export const HeroCarousel: React.FC<HeroCarouselProps> = ({
                 fontFamily: 'Georgia, serif',
                 fontStyle: 'italic',
                 fontSize: '46px',
+                color: '#1f1a1a',
               }}
-              className="text-[#111111] leading-[1.08] tracking-tight"
+              className="text-[#1f1a1a] leading-[1.08] tracking-tight"
             >
-              Rent a Car in<br />
-              Karachi Self-Drive<br />
-              &amp;<br />
-              <span className="text-[#C8102E]">Chauffeur Services</span>
+              RENT A CAR IN<br />
+              KARACHI AND ALL<br />
+              PAKISTAN<br />
+              <span className="text-[#C8102E]">TOWER SERVICES</span>
             </h1>
 
             {/* Subtitle paragraph (Selector 2) */}
@@ -125,9 +126,10 @@ export const HeroCarousel: React.FC<HeroCarouselProps> = ({
               style={{
                 fontFamily: 'Times New Roman, serif',
                 fontStyle: 'italic',
-                fontSize: '12px',
+                fontSize: '13px',
+                fontWeight: 'bold',
               }}
-              className="text-[#444444] leading-relaxed max-w-lg font-normal"
+              className="text-[#444444] leading-relaxed max-w-lg font-bold"
             >
               Choose from economy cars, sedans, luxury SUVs and 7-seater vans with driver or self-drive at transparent daily and monthly rates from Rs 3,500/day. Doorstep delivery anywhere in Karachi.
             </p>
@@ -160,6 +162,8 @@ export const HeroCarousel: React.FC<HeroCarouselProps> = ({
                   className="relative w-full h-full rounded-full p-2.5 sm:p-3 shadow-2xl flex items-center justify-center border-4 border-white/40"
                   style={{
                     backgroundColor: '#e8dcdc',
+                    height: '390px',
+                    color: '#3d3d3d',
                     clipPath: 'circle(50% at 50% 50%)',
                     WebkitClipPath: 'circle(50% at 50% 50%)',
                   }}
