@@ -23,9 +23,9 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/bulletproof_v8_b6.jpg',
     },
     rates: {
-      tenHoursCity: 'Rs. 90,000 / 12 Hrs',
+      tenHoursCity: 'Rs. 70,000 / 10 Hrs',
       intercityPerKm: 'Custom Ballistic Escort Rate',
-      dailyOrEvent: 'Rs. 90,000 / 12 Hrs',
+      dailyOrEvent: 'Rs. 70,000 / 10 Hrs',
     },
     specs: {
       engine: '4.6L / 5.7L V8 32-Valve Powerhouse Built for Armored Payload',
@@ -402,7 +402,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/toyota_prado.jpg',
     },
     rates: {
-      tenHoursCity: 'Rs. 18,000 / 10 Hrs',
+      tenHoursCity: 'Rs. 16,000 / 10 Hrs',
       intercityPerKm: 'Rs. 85 / km',
       dailyOrEvent: 'Rs. 22,000 / Day',
     },
@@ -440,9 +440,9 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/oshan_x7_front.jpg',
     },
     rates: {
-      tenHoursCity: 'Rs. 8,000 / 10 Hrs',
+      tenHoursCity: 'Rs. 12,000 / 10 Hrs',
       intercityPerKm: 'Rs. 58 / km',
-      dailyOrEvent: 'Rs. 10,500 / Day',
+      dailyOrEvent: 'Rs. 12,000 / Day',
     },
     specs: {
       engine: '1.5L BlueCore TGDI Turbocharged (185 hp)',
@@ -551,7 +551,7 @@ export const FLEET_VEHICLES: Vehicle[] = [
       interior: '/cars/toyota_noah.jpg',
     },
     rates: {
-      tenHoursCity: 'Rs. 8,000 / 10 Hrs',
+      tenHoursCity: 'Rs. 10,000 / 10 Hrs',
       intercityPerKm: 'Rs. 50 / km',
       dailyOrEvent: 'Rs. 10,000 / Day',
     },
