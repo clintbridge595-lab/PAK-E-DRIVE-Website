@@ -47,7 +47,14 @@ export const BookingModal: React.FC<BookingModalProps> = ({
         onClick={(e) => e.stopPropagation()}
       >
         {/* Modal Header: Solid Teal #0D919C Bar */}
-        <div className="bg-[#0D919C] text-white p-5 sm:p-6 flex items-center justify-between">
+        <div
+          style={{
+            fontFamily: 'Georgia, serif',
+            fontStyle: 'italic',
+            fontSize: '16px',
+          }}
+          className="bg-[#0D919C] text-white p-5 sm:p-6 flex items-center justify-between"
+        >
           <div>
             <span className="text-xs text-teal-100 font-bold uppercase tracking-wider block">
               Reservation Desk
@@ -66,7 +73,14 @@ export const BookingModal: React.FC<BookingModalProps> = ({
         </div>
 
         {/* Modal Form */}
-        <form onSubmit={handleSubmit} className="p-5 sm:p-6 space-y-4">
+        <form
+          onSubmit={handleSubmit}
+          style={{
+            fontFamily: 'Georgia, serif',
+            fontStyle: 'italic',
+          }}
+          className="p-5 sm:p-6 space-y-4"
+        >
           <div>
             <label className="block text-xs font-bold text-[#111111] mb-1.5 uppercase tracking-wider">
               Select Vehicle
